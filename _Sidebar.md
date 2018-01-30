@@ -8,3 +8,6 @@
 
 ### MVVM and Views
 * [MVVM KnockoutJS](https://github.com/markjackmilian/Bridge.Spaf/wiki/MVVM)
+
+### Test your app
+* [EasyTests](https://github.com/markjackmilian/Bridge.Spaf/wiki/Test)
